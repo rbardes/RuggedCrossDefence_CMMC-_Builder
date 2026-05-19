@@ -1,0 +1,28 @@
+# CLIENT DATA — NEVER COMMIT
+shared/outputs/
+shared/context/client-*.md
+agents/*/outputs/
+
+# ENVIRONMENT AND SECRETS
+.env
+.env.local
+*.key
+*.pem
+api_keys.txt
+
+# OS FILES
+.DS_Store
+Thumbs.db
+
+# EDITOR FILES
+.vscode/settings.json
+.idea/
+*.swp
+*~
+
+# LOGS
+*.log
+
+# TEMP
+*.tmp
+*.bak
